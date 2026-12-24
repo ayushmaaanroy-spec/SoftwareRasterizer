@@ -1,5 +1,7 @@
 # Software Rasterizer
 
+[![tests](https://github.com/ayushmaaanroy-spec/SoftwareRasterizer/actions/workflows/tests.yml/badge.svg)](https://github.com/ayushmaaanroy-spec/SoftwareRasterizer/actions/workflows/tests.yml)
+
 A 3D renderer that runs entirely on the CPU. No OpenGL, Vulkan or DirectX. The
 only dependency is the standard library, which includes the PNG writer.
 
